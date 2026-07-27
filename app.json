@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "MedPeriOp — SAHISC",
+    "slug": "medperiop-perioperatorio",
+    "owner": "trictracxliv",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "medperiop",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "icon": "./assets/icon.png",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "br.com.sahisc.medperiop"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "br.com.sahisc.medperiop"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "experiments": {
+      "baseUrl": "/medperiop-sahisc"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset"
+    ],
+    "extra": {
+      "router": {}
+    }
+  }
+}
