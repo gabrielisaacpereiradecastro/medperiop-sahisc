@@ -36,7 +36,10 @@
       "expo-asset"
     ],
     "extra": {
-      "router": {}
+      "router": {},
+      "eas": {
+        "projectId": "810350cc-40c3-4719-9eb7-54b7f6816444"
+      }
     }
   }
 }
